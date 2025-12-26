@@ -1,0 +1,13 @@
+database:
+  host: "192.168.56.3"
+  port: 5432
+  username: "admin"
+  password: "admin"
+  name: "students"
+  ssl_mode: "disable"
+
+kafka:
+  host: "192.168.56.3"
+  port: 9092
+  chat_commands_topic: "chat.commands"
+  chat_events_topic: "chat.events"
